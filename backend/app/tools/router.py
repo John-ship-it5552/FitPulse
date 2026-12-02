@@ -7,7 +7,7 @@ Priority:
 2. Keyword match → specific tool
 3. LLM function-calling fallback
 """
-from typing import Optional, Tuple
+from typing import Tuple
 
 # Keyword → tool mapping
 KEYWORD_ROUTES = {
